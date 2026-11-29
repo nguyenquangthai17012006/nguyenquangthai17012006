@@ -1,16 +1,25 @@
-## Hi there 👋
+<div align="center">
+  <img src="https://raw.githubusercontent.com/nguyenquangthai17012006/thainguyen/main/welcome.gif" alt="Welcome banner" width="100%" />
 
-<!--
-**nguyenquangthai17012006/nguyenquangthai17012006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  # Xin chào, mình là Nguyễn Quang Thái 👋
 
-Here are some ideas to get you started:
+  Chào mừng bạn đến với trang GitHub của mình!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  [Xem các dự án của mình](https://github.com/nguyenquangthai17012006?tab=repositories)
+</div>
+
+---
+
+## Giới thiệu
+
+Mình là **Nguyễn Quang Thái**. Đây là nơi mình lưu trữ các dự án, chia sẻ sản phẩm và cập nhật quá trình học tập, phát triển của mình.
+
+## Liên hệ
+
+- GitHub: [@nguyenquangthai17012006](https://github.com/nguyenquangthai17012006)
+
+---
+
+<div align="center">
+  Cảm ơn bạn đã ghé thăm! ✨
+</div>
