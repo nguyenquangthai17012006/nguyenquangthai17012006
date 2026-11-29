@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=FFB7C5&center=true&vCenter=true&width=600&lines=Hi+there+%F0%9F%91%8B%2C+I+am+Nguy%E1%BB%85n+Quang+Th%C3%A1i;Welcome+to+My+Profile!;Etudiant+en+informatique+au+Vietnam" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=FFB7C5&center=true&vCenter=true&width=600&lines=Salut+%F0%9F%91%8B%2C+Je+suis+Nguyen+Quang+i;Bienvenue+sur+mon+profil!;Etudiant+en+informatique+au+Vietnam" alt="Typing SVG" />
   </a>
 </p>
 
