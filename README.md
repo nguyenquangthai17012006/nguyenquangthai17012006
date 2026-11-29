@@ -23,3 +23,6 @@
 - 🌟 Posez-moi des questions sur
 - 🚀 Comment me contacter
 - ⚡ Anecdote
+<div align="center">
+  <img src="https://raw.githubusercontent.com/nguyenquangthai17012006/thainguyen/main/end_welcome.gif" alt="Welcome banner" width="100%" />
+</div>
