@@ -15,7 +15,7 @@
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=FFB7C5&center=true&vCenter=true&width=600&lines=Salut+%F0%9F%91%8B%2C+Je+suis+Nguyen+Quang+Thai;Bienvenue+sur+mon+profil!;Etudiant+en+informatique+au+Vietnam" alt="Typing SVG" />
   </a>
 </p>
-## Sur moi
+<h2>Sur moi</h2>
 
 - ☕ J'apprends actuellement
 - 💡 Je cherche à collaborer sur
